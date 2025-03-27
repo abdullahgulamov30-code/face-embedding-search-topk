@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "face-embedding-search-topk"
+version = "0.1.0"
+description = "Cosine-similarity top-k search over face embeddings with a threshold and a margin rule, for 1:N identification."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["face-recognition", "face-search", "1-n-identification", "embeddings", "cosine-similarity", "biometrics", "face-verification"]
+
+[project.scripts]
+topk = "topk.__main__:main"
+
+[tool.setuptools]
+packages = ["topk"]
